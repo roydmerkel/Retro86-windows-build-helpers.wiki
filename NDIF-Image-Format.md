@@ -1,17 +1,18 @@
 NDIF research
 * NDIF resource fork:
    * Resource type "bcem":
-      * data format
-         * 2 bytes - mystery, might be flags (read only and read/write images are 0x000a, where as read only compressed is 0x000b)
-         * 2 bytes - mystery
-         * 1 byte - volume name length (maximum 27 -- 0x1b)
-         * 27 bytes - volume name
-         * 36 bytes - mystery (volume name? disk copy 4.2 format uses 63 byte name)
-         * 4 bytes - mystery
-         * 8 bytes - mystery
-         * 4 bytes - image CRC
-         * 116 bytes - mystery
-      * resource name = volume name
+      * rw image:
+         * data format
+            * 2 bytes - mystery, might be flags (read only and read/write images are 0x000a, where as read only compressed is 0x000b)
+            * 2 bytes - mystery
+            * 1 byte - volume name length (maximum 27 -- 0x1b)
+            * 27 bytes - volume name
+            * 36 bytes - mystery (volume name? disk copy 4.2 format uses 63 byte name)
+            * 4 bytes - mystery
+            * 8 bytes - mystery
+            * 4 bytes - image CRC
+            * 116 bytes - mystery
+         * resource name = volume name
    * Resource type "STR ":
       * "Disk Copy"
    * Resource type "vers":
