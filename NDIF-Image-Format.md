@@ -19,3 +19,6 @@ NDIF research
       * mystery
       * image type string - TODO, what is this? example: "OS HFS 1.4 MB"
       * image CRC - example: "image CRC: $0728518D"
+   * data file
+       * the data file has a header, no idea yet how to determine how big it is...
+       * the data file has a 512 byte footer
