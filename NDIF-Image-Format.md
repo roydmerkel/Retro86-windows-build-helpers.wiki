@@ -13,6 +13,19 @@ NDIF research
             * 4 bytes - image CRC
             * 116 bytes - mystery
          * resource name = volume name
+      * ro/comp image:
+         * data format
+            * 2 bytes - mystery
+            * 1 byte - volume name length (maximum 27 -- 0x1b)
+            * 27 bytes - volume name
+            * 36 bytes - mystery (volume name? disk copy 4.2 format uses 63 byte name)
+            * 4 bytes - mystery
+            * 8 bytes - mystery
+            * 4 bytes - image CRC
+            * 52 bytes - mystery
+            * 4 bytes - mystery (data header length?)
+            * 8 bytes - mystery
+            * ??? bytes - mystery
    * Resource type "STR ":
       * "Disk Copy"
    * Resource type "vers":
